@@ -1,0 +1,21 @@
+{
+  "validUser": {
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "invalidUser": {
+    "email": "wrong@test.com",
+    "password": "wrongpassword"
+  },
+    "search": {
+    "valid": "Hammer",
+    "invalid": "Spaceship"
+  },
+  
+  "contactForm": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john@example.com",
+    "message": "This is a test message for the contact form. It should be long enough to pass validation."
+  }
+}

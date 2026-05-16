@@ -1,0 +1,1 @@
+This is a valid text file containing some sample data for the contact form upload test.
